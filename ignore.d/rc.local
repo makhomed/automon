@@ -1,0 +1,3 @@
+
+systemd-rc-local-generator: /etc/rc.d/rc.local is not marked executable, skipping.
+

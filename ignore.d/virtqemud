@@ -1,0 +1,5 @@
+
+virtqemud\[\d+\]: Guest agent is not responding: QEMU guest agent is not connected
+
+virtqemud\[\d+\]: argument unsupported: QEMU guest agent is not configured
+
